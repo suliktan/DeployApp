@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Скачать наше приложение</title>
+    <!-- Подключаем TailwindCSS для стилей -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        /* Легкий градиент на фоне */
+        
+        body {
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+        }
+    </style>
+</head>
+
+<body class="text-slate-200 font-sans min-h-screen flex flex-col justify-between items-center p-6">
+
+    <!-- Основной контент -->
+    <main class="flex-1 flex flex-col items-center justify-center max-w-md text-center my-auto">
+
+        <!-- Иконка/Логотип приложения (замени src на свою картинку, если есть) -->
+        <div class="w-24 h-24 bg-indigo-600 rounded-3xl shadow-2xl flex items-center justify-center mb-6 animate-bounce duration-1000">
+            <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+            </svg>
+        </div>
+
+        <!-- Название и описание -->
+        <h1 class="text-3xl font-extrabold tracking-tight text-white mb-3">
+            SwimmLove
+        </h1>
+        <p class="text-slate-400 text-base mb-8 leading-relaxed">
+            Добро пожаловать! Нажми на кнопку ниже, чтобы скачать последнюю версию официального Android-приложения (.apk) прямо на свой смартфон.
+        </p>
+
+        <!-- Кнопка скачивания -->
+        <!-- ЗАМЕНИ 'ССЫЛКА_НА_ТВОЙ_ДИСК' на реальную ссылку на APK -->
+        <a href="https://drive.google.com/uc?export=download&id=1YfmOTxzMQ4d00WPEL0xoseADy5Orl8Me" target="_blank" class="w-full inline-flex items-center justify-center bg-indigo-500 hover:bg-indigo-600 text-white font-bold py-4 px-6 rounded-2xl shadow-lg hover:shadow-indigo-500/3xl transition-all duration-300 transform hover:-translate-y-1 active:translate-y-0 text-lg">
+            <svg class="w-6 h-6 mr-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+            </svg> Скачать APK
+        </a>
+
+        <!-- Инструкция/Заметка -->
+        <p class="text-xs text-slate-500 mt-4 italic">
+            * Перед установкой убедись, что в настройках телефона разрешена установка из неизвестных источников.
+        </p>
+    </main>
+
+    <!-- Подвал (Footer) -->
+    <footer class="w-full text-center py-4 border-t border-slate-800/50 mt-auto">
+        <p class="text-xs text-slate-500">
+            &copy; 2026 Проект. Все права защищены.
+        </p>
+    </footer>
+
+</body>
+
+</html>
